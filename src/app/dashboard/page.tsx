@@ -8,11 +8,11 @@ export const metadata: Metadata = {
 
 export default function Dashboard() {
   return (
-    <div>
+    <main className="p-6 space-y-4">
       <h1>Dashboard Page</h1>
       <p>Overview of application metrics and activity.</p>
       <LineChart />
-    </div>
+    </main>
   );
 }
 
