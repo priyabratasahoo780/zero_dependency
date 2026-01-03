@@ -7,7 +7,7 @@ export const metadata: Metadata = {
 
 export default function Login() {
   return (
-    <main>
+    <main className="p-6 space-y-2">
       <h1>Login Page</h1>
       <p>Sign in to access your account.</p>
     </main>
