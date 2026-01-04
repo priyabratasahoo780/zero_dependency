@@ -7,7 +7,7 @@ export const metadata: Metadata = {
 
 export default function Register() {
   return (
-    <main>
+    <main className="p-6 space-y-2">
       <h1>Register Page</h1>
       <p>Create a new account to get started.</p>
     </main>
