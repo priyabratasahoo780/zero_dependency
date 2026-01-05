@@ -7,7 +7,7 @@ export const metadata: Metadata = {
 
 export default function ForgetPassword() {
   return (
-    <main>
+    <main className="p-6 space-y-2">
       <h1>Forget Password Page</h1>
       <p>Reset your account password.</p>
     </main>
