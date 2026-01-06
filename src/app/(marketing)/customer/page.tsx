@@ -7,7 +7,7 @@ export const metadata: Metadata = {
 
 export default function Customer() {
   return (
-    <main>
+    <main className="p-6 space-y-2">
       <h1>Customer Page</h1>
       <p>Manage customer insights and engagement.</p>
     </main>
