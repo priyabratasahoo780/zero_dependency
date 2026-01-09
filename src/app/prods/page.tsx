@@ -9,13 +9,13 @@ export default function Products() {
   const items = ["Product 1", "Product 2", "Product 3", "Product 4"];
 
   return (
-    <div>
+    <main className="p-6 space-y-3">
       <h1>Products</h1>
-      <ul>
+      <ul className="list-disc pl-5 space-y-1">
         {items.map((item) => (
           <li key={item}>{item}</li>
         ))}
       </ul>
-    </div>
+    </main>
   );
 }
