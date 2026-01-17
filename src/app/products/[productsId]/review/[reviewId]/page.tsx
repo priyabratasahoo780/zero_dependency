@@ -14,7 +14,7 @@ export default async function ReviewDetailPage({ params }: ProductsProps) {
   }
 
   return (
-    <main>
+    <main className="p-6">
       <h1>
         Review {reviewId} for {productsId}
       </h1>
