@@ -6,7 +6,7 @@ export default function ProductLayout({
   return (
     <div>
       {children}
-      <section>
+      <section className="px-6 py-4">
         <h2>Featured Products</h2>
       </section>
     </div>
