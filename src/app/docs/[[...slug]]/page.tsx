@@ -18,25 +18,25 @@ export default async function NestedRoutingPage({
 
   if (slug?.length === 2) {
     return (
-      <div>
+      <main className="p-6">
         <h1>
           Viewing docs for feature {slug[0]} and concept {slug[1]}
         </h1>
-      </div>
+      </main>
     );
   }
 
   if (slug?.length === 1) {
     return (
-      <div>
+      <main className="p-6">
         <h1>Viewing docs for feature {slug[0]}</h1>
-      </div>
+      </main>
     );
   }
 
   return (
-    <div>
+    <main className="p-6">
       <h1>Docs Home Page</h1>
-    </div>
+    </main>
   );
 }
