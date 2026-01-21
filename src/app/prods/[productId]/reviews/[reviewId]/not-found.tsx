@@ -9,7 +9,7 @@ export default function NotFoundProduct() {
   const reviewId = segments[4] ?? "unknown";
 
   return (
-    <main>
+    <main className="p-6 space-y-2">
       <h1>
         Review {reviewId} not found for product {productId}
       </h1>
