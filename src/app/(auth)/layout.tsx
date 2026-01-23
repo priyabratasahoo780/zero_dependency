@@ -30,7 +30,7 @@ export default function AuthLayout({
       <body className="min-h-full flex flex-col">
         <main className="flex-1">{children}</main>
 
-        <footer className="mt-auto bg-gray-800 text-white py-4">
+        <footer className="mt-auto bg-gray-800 text-white py-4 px-6">
           <p>footer</p>
         </footer>
       </body>
