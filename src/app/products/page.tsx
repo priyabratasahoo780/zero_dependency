@@ -1,3 +1,10 @@
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "Products | Zero Dependency",
+  description: "Select a product to view its details and reviews.",
+};
+
 export default function Products() {
   return (
     <div>
