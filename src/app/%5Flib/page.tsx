@@ -1,8 +1,8 @@
 export default function PrivateFolder() {
   return (
-    <div>
+    <main>
       <h1>Private Folder Route</h1>
       <p>Demonstrates URL-encoded underscore routing in Next.js.</p>
-    </div>
+    </main>
   );
 }
