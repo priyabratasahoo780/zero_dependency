@@ -7,9 +7,10 @@ type ProductType = {
 export default async function ProductDetailPage({ params }: ProductType) {
   const { productId } = await params;
   return (
-    <div>
+    <main>
       <h1>Product Details: {productId}</h1>
-    </div>
+      <p>Viewing specifications for product #{productId}.</p>
+    </main>
   );
 }
 
