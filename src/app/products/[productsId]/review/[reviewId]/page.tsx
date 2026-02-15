@@ -14,11 +14,11 @@ export default async function ReviewDetailPage({ params }: ProductsProps) {
   }
 
   return (
-    <div>
+    <main>
       <h1>
         Review {reviewId} for {productsId}
       </h1>
-    </div>
+    </main>
   );
 }
 
