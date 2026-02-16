@@ -1,3 +1,10 @@
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "Documentation | Zero Dependency",
+  description: "Explore feature and concept documentation.",
+};
+
 type NestedRoutingPageProps = {
   params: Promise<{
     slug?: string[];
