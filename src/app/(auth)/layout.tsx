@@ -28,9 +28,7 @@ export default function AuthLayout({
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col">
-       
-        
-        {children}  
+        <main className="flex-1">{children}</main>
 
         <footer className="mt-auto bg-gray-800 text-white py-4">
           <p>footer</p>
