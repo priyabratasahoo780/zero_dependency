@@ -31,8 +31,8 @@ export default function MarketLayout({
         <header className="bg-gray-800 text-white py-4">
           <p>header</p>
         </header>
-        
-        {children}  
+
+        <main className="flex-1">{children}</main>
 
         <footer className="mt-auto bg-gray-800 text-white py-4">
           <p>footer</p>
