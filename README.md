@@ -12,6 +12,12 @@ This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-
 - `/products`, `/prods` — Dynamic product and review routes
 - `/docs/[[...slug]]` — Optional catch-all documentation route
 
+### Tech Stack
+
+- Next.js (App Router)
+- React & TypeScript
+- Tailwind CSS
+
 ## Getting Started
 
 First, run the development server:
