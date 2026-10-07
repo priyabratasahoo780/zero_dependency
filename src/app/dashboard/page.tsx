@@ -1,7 +1,8 @@
-export default function dashboard(){
-  return(
-      <div>
-       <h1>dashboard page</h1>
-      </div>
-  )
+export default function Dashboard() {
+  return (
+    <div>
+      <h1>Dashboard Page</h1>
+      <p>Overview of application metrics and activity.</p>
+    </div>
+  );
 }
