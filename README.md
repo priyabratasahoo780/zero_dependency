@@ -1,5 +1,9 @@
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
+## Overview
+
+`zero_dependency` explores Next.js App Router conventions including route groups (`(auth)`, `(marketing)`), dynamic segments, catch-all routes, and custom not-found boundaries.
+
 ## Getting Started
 
 First, run the development server:
