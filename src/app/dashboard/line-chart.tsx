@@ -1,7 +1,8 @@
 export default function LineChart() {
-  return(
+  return (
     <div>
-      <h1>line chart</h1>
+      <h2>Line Chart</h2>
+      <p>Visualizes trend data over time.</p>
     </div>
-  )
+  );
 }
