@@ -1,14 +1,18 @@
 "use client";
 
-import {usePathname} from "next/navigation";
+import { usePathname } from "next/navigation";
 
-export default function Notfound(){
+export default function NotFound() {
   const pathname = usePathname();
-  const productId = pathname.split("/")[2];
-  const reviewId = pathname.split("/")[4];
-  return(
+  const segments = pathname.split("/");
+  const productId = segments[2] ?? "unknown";
+  const reviewId = segments[4] ?? "unknown";
+
+  return (
     <div>
-      <h2>Review {reviewId} not found for product {productId}</h2>
+      <h2>
+        Review {reviewId} not found for product {productId}
+      </h2>
     </div>
-  )
+  );
 }
