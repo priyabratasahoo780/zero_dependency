@@ -1,11 +1,14 @@
-export default function products(){
-   return (
-     <>
-     <h1>product1</h1>
-     <h1>product2</h1>
-     <h1>product3</h1>
-     <h1>product4</h1>
+export default function Products() {
+  const items = ["Product 1", "Product 2", "Product 3", "Product 4"];
 
-     </>
-   )
+  return (
+    <div>
+      <h1>Products</h1>
+      <ul>
+        {items.map((item) => (
+          <li key={item}>{item}</li>
+        ))}
+      </ul>
+    </div>
+  );
 }
