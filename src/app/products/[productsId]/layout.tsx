@@ -3,10 +3,12 @@ export default function ProductLayout({
 }: {
   children: React.ReactNode;
 }) {
-  return(
-   <>
-   {children}
-   <h1>features products</h1>
-   </>
-  )
+  return (
+    <div>
+      {children}
+      <section>
+        <h2>Featured Products</h2>
+      </section>
+    </div>
+  );
 }
