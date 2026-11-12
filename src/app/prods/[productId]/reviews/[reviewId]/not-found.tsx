@@ -2,14 +2,18 @@
 
 import { usePathname } from "next/navigation";
 
-export default function NotfoundProduct() {
+export default function NotFoundProduct() {
   const pathname = usePathname();
-  const productId = pathname.split("/")[2];
-  const reviewId = pathname.split("/")[4];
+  const segments = pathname.split("/");
+  const productId = segments[2] ?? "unknown";
+  const reviewId = segments[4] ?? "unknown";
 
   return (
     <div>
-      <h1>Product id not found is : {productId} and Review details products : {reviewId}</h1>
+      <h1>
+        Review {reviewId} not found for product {productId}
+      </h1>
     </div>
   );
 }
+
