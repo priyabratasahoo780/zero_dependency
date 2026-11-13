@@ -1,22 +1,24 @@
-import React from 'react'
-import {notFound} from "next/navigation";
- type productsProps = {
-   params : Promise<{
-      reviewId: string,
-      productsId: string
-   }>
- }
-export default async function page({params}: productsProps) {
-    const {reviewId, productsId} = await params;
-    if(parseInt(reviewId) > 1000){
-      notFound();
-    }
-    console.log("reviewId: ", reviewId);
-    console.log("productsId: ", productsId);
+import { notFound } from "next/navigation";
+
+type ProductsProps = {
+  params: Promise<{
+    reviewId: string;
+    productsId: string;
+  }>;
+};
+
+export default async function ReviewDetailPage({ params }: ProductsProps) {
+  const { reviewId, productsId } = await params;
+  if (parseInt(reviewId, 10) > 1000) {
+    notFound();
+  }
 
   return (
     <div>
-      <h1>review {reviewId} for {productsId}</h1>
+      <h1>
+        Review {reviewId} for {productsId}
+      </h1>
     </div>
-  )
+  );
 }
+
