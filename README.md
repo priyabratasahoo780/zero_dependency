@@ -4,6 +4,14 @@ This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-
 
 `zero_dependency` explores Next.js App Router conventions including route groups (`(auth)`, `(marketing)`), dynamic segments, catch-all routes, and custom not-found boundaries.
 
+### Routes
+
+- `/login`, `/register`, `/forget-password` — Authentication route group
+- `/customer`, `/revnue` — Marketing route group
+- `/dashboard` — Dashboard with embedded `LineChart`
+- `/products`, `/prods` — Dynamic product and review routes
+- `/docs/[[...slug]]` — Optional catch-all documentation route
+
 ## Getting Started
 
 First, run the development server:
